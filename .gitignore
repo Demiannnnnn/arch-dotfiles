@@ -1,0 +1,30 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Archivos de respaldo y temporales de editores
+*~
+*.swp
+*.swo
+*.bak
+
+# Directorios de IDEs y editores
+.vscode/
+.idea/
+
+# Secretos y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+token*.txt
+
+# Caché y logs
+*.log
+.cache/
+__pycache__/
+*.pyc
